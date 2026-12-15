@@ -67,7 +67,7 @@ Every rule keeps a `why` in your words with the date, so nobody has to ask you a
 
 ## Credits
 
-Made by [Nastia Gritsay](https://github.com/angritsay), a product designer who makes AI-built apps earn. These checks come from an iPhone language app I built with agents, where the store text, the pricing page and the paywall all take their plan lines from one list, and the build fails when a plan could cost more than its ceiling.
+Made by [Nastia Gritsay](https://github.com/angritsay), a product designer who makes AI-built apps earn. These checks come from [Jingjok](https://jingjok.app), the iPhone app for speaking Thai that I built with agents, where the store text, the pricing page and the paywall all take their plan lines from one list, and the build fails when a plan could cost more than its ceiling.
 
 If a check catches one wrong promise before your users do, a ⭐ helps other makers find it. More kits like this: [my GitHub](https://github.com/angritsay).
 
