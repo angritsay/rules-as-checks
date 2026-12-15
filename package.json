@@ -1,0 +1,13 @@
+{
+  "name": "rules-as-checks",
+  "version": "0.1.0",
+  "description": "Money and copy rules for AI-built apps, as checks that fail the build.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "rules": "node check.mjs",
+    "test": "node --test test/*.test.mjs",
+    "example": "node check.mjs rules.config.mjs --root examples/tidepool; node examples/tidepool/money.check.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
